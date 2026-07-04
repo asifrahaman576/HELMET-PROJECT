@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Helmet</string>
+    <string name="login">Login</string>
+    <string name="register">Create Account</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="name">Full Name</string>
+    <string name="blood_group">Blood Group</string>
+    <string name="bike_number">Bike Number</string>
+    <string name="emergency_contact_1">Emergency Contact 1</string>
+    <string name="emergency_contact_2">Emergency Contact 2 (Optional)</string>
+    <string name="save_profile">Save Profile</string>
+    <string name="connect_helmet">Connect Helmet</string>
+    <string name="find_helmet">Find My Helmet</string>
+    <string name="settings">Settings</string>
+    <string name="crash_detected">CRASH DETECTED!</string>
+    <string name="slide_to_cancel">Slide to Cancel</string>
+    <string name="emergency_alert">Emergency services will be contacted</string>
+    <string name="ride_mode">RIDE MODE</string>
+    <string name="connected">CONNECTED</string>
+    <string name="disconnected">DISCONNECTED</string>
+</resources>

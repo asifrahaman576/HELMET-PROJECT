@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Background Gradients -->
+    <color name="background_dark_start">#0f0c29</color>
+    <color name="background_dark_middle">#302b63</color>
+    <color name="background_dark_end">#24243e</color>
+    
+    <!-- Card Backgrounds -->
+    <color name="card_dark">#1a1a2e</color>
+    <color name="card_darker">#16213e</color>
+    <color name="card_glass">#26FFFFFF</color>
+    
+    <!-- Primary Colors - Electric Blue/Purple -->
+    <color name="primary_electric">#667eea</color>
+    <color name="primary_purple">#764ba2</color>
+    <color name="primary_cyan">#00d4ff</color>
+    <color name="primary_blue">#4facfe</color>
+    
+    <!-- Accent Colors -->
+    <color name="accent_neon_blue">#00f2fe</color>
+    <color name="accent_neon_purple">#a855f7</color>
+    <color name="accent_pink">#f093fb</color>
+    
+    <!-- Status Colors -->
+    <color name="success_green">#10b981</color>
+    <color name="success_green_glow">#34d399</color>
+    <color name="warning_orange">#f59e0b</color>
+    <color name="warning_amber">#fbbf24</color>
+    <color name="error_red">#ef4444</color>
+    <color name="error_red_glow">#f87171</color>
+    <color name="info_blue">#3b82f6</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#cbd5e1</color>
+    <color name="text_tertiary">#94a3b8</color>
+    <color name="text_hint">#64748b</color>
+    
+    <!-- Overlay & Shadow -->
+    <color name="overlay_dark">#80000000</color>
+    <color name="shadow_color">#40000000</color>
+    
+    <!-- Gradient Stops -->
+    <color name="gradient_start">#667eea</color>
+    <color name="gradient_end">#764ba2</color>
+    <color name="gradient_secondary_start">#4facfe</color>
+    <color name="gradient_secondary_end">#00f2fe</color>
+</resources>

@@ -1,0 +1,17 @@
+*.log
+*.tmp
+*.bak
+.DS_Store
+.idea/
+.vscode/
+
+node_modules/
+dist/
+build/
+coverage/
+
+*.iml
+*.apk
+*.aab
+*.keystore
+local.properties

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1047835158000",
+    "project_id": "helme-t15b45",
+    "storage_bucket": "helme-t15b45.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1047835158000:android:930fc3382a6bed77616935",
+        "android_client_info": {
+          "package_name": "com.smarthelmet.rider"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBi9NNxZhiV2qQEnJJhvv1kFtVEa_Gt8_I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

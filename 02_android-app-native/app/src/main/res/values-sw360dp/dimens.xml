@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Smaller spacing for compact screens -->
+    <dimen name="spacing_xlarge">20dp</dimen>
+    <dimen name="spacing_xxlarge">28dp</dimen>
+    <dimen name="spacing_huge">40dp</dimen>
+
+    <!-- Smaller text sizes -->
+    <dimen name="text_size_huge">28sp</dimen>
+    <dimen name="text_size_title">32sp</dimen>
+    <dimen name="text_size_display">36sp</dimen>
+
+    <!-- Smaller animations -->
+    <dimen name="animation_size_normal">80dp</dimen>
+    <dimen name="animation_size_medium">100dp</dimen>
+    <dimen name="animation_size_large">120dp</dimen>
+    <dimen name="animation_size_xlarge">160dp</dimen>
+    <dimen name="animation_size_xxlarge">200dp</dimen>
+
+    <!-- Smaller card heights -->
+    <dimen name="card_height_medium">120dp</dimen>
+    <dimen name="card_height_large">140dp</dimen>
+</resources>

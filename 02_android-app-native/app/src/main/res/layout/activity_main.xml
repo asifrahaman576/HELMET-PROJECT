@@ -1,0 +1,430 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_background">
+
+    <!-- Header with Enhanced Glass Morphism Effect -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/header_card"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/spacing_xlarge"
+        android:layout_marginTop="@dimen/spacing_huge"
+        android:layout_marginEnd="@dimen/spacing_xlarge"
+        app:cardCornerRadius="@dimen/card_radius_xxlarge"
+        app:cardElevation="@dimen/elevation_xlarge"
+        app:cardBackgroundColor="@color/card_glass"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/spacing_xlarge"
+            android:gravity="center">
+
+            <com.airbnb.lottie.LottieAnimationView
+                android:id="@+id/helmet_animation"
+                android:layout_width="@dimen/animation_size_normal"
+                android:layout_height="@dimen/animation_size_normal"
+                app:lottie_rawRes="@raw/helmet_anim"
+                app:lottie_autoPlay="true"
+                app:lottie_loop="true" />
+
+            <TextView
+                android:id="@+id/header_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SMART HELMET"
+                android:textSize="@dimen/text_size_huge"
+                android:textColor="@color/text_primary"
+                android:textStyle="bold"
+                android:letterSpacing="0.12"
+                android:fontFamily="sans-serif-black"
+                android:layout_marginTop="@dimen/spacing_medium"
+                android:shadowColor="@color/shadow_color"
+                android:shadowDx="0"
+                android:shadowDy="4"
+                android:shadowRadius="8" />
+
+            <TextView
+                android:id="@+id/helmet_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SmartHelmet ESP32"
+                android:textSize="@dimen/text_size_small"
+                android:textColor="@color/text_secondary"
+                android:layout_marginTop="@dimen/spacing_tiny" />
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    <!-- Enhanced Status Card with Premium Design -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/status_card"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_xxlarge"
+        android:layout_marginStart="@dimen/spacing_xlarge"
+        android:layout_marginEnd="@dimen/spacing_xlarge"
+        app:cardCornerRadius="@dimen/card_radius_huge"
+        app:cardElevation="@dimen/elevation_xxlarge"
+        app:cardBackgroundColor="@color/card_dark"
+        app:layout_constraintTop_toBottomOf="@id/header_card"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="@dimen/spacing_xxlarge"
+            android:paddingEnd="@dimen/spacing_xxlarge"
+            android:paddingTop="@dimen/spacing_xlarge"
+            android:paddingBottom="@dimen/spacing_xlarge"
+            android:minHeight="@dimen/card_height_large">
+
+            <!-- Animated Pulse Ring -->
+            <View
+                android:id="@+id/pulse_ring"
+                android:layout_width="@dimen/status_ring_size"
+                android:layout_height="@dimen/status_ring_size"
+                android:background="@drawable/pulse_ring"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent" />
+
+            <ImageView
+                android:id="@+id/status_indicator"
+                android:layout_width="@dimen/status_indicator_size"
+                android:layout_height="@dimen/status_indicator_size"
+                android:background="@drawable/status_circle"
+                android:elevation="@dimen/elevation_small"
+                app:layout_constraintTop_toTopOf="@id/pulse_ring"
+                app:layout_constraintStart_toStartOf="@id/pulse_ring"
+                app:layout_constraintEnd_toEndOf="@id/pulse_ring"
+                app:layout_constraintBottom_toBottomOf="@id/pulse_ring" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginStart="@dimen/spacing_xlarge"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toEndOf="@id/pulse_ring"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent">
+
+                <TextView
+                    android:id="@+id/status_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="DISCONNECTED"
+                    android:textSize="@dimen/text_size_xxlarge"
+                    android:textColor="@color/text_primary"
+                    android:textStyle="bold"
+                    android:fontFamily="sans-serif-black"
+                    android:letterSpacing="0.05" />
+
+                <TextView
+                    android:id="@+id/status_subtitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ready to connect"
+                    android:textSize="@dimen/text_size_small"
+                    android:textColor="@color/text_secondary"
+                    android:layout_marginTop="@dimen/spacing_tiny" />
+
+            </LinearLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    <!-- Enhanced Info Grid -->
+    <LinearLayout
+        android:id="@+id/info_grid"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/spacing_xlarge"
+        android:layout_marginStart="@dimen/spacing_xlarge"
+        android:layout_marginEnd="@dimen/spacing_xlarge"
+        android:baselineAligned="false"
+        app:layout_constraintTop_toBottomOf="@id/status_card"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Enhanced Battery Card -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/battery_card"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/card_height_medium"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacing_medium"
+            app:cardCornerRadius="@dimen/card_radius_xxlarge"
+            app:cardElevation="@dimen/elevation_large"
+            app:cardBackgroundColor="@color/card_dark">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="@dimen/spacing_large">
+
+                <TextView
+                    android:id="@+id/battery_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🔋"
+                    android:textSize="@dimen/icon_size_normal"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintStart_toStartOf="parent" />
+
+                <TextView
+                    android:id="@+id/battery_percent"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="--"
+                    android:textSize="@dimen/text_size_display"
+                    android:textColor="@color/text_primary"
+                    android:textStyle="bold"
+                    android:fontFamily="sans-serif-black"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintBottom_toTopOf="@id/battery_progress" />
+
+                <ProgressBar
+                    android:id="@+id/battery_progress"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="0dp"
+                    android:layout_height="14dp"
+                    android:progress="0"
+                    android:max="100"
+                    android:progressDrawable="@drawable/battery_progress"
+                    android:layout_marginTop="@dimen/spacing_medium"
+                    app:layout_constraintTop_toBottomOf="@id/battery_percent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.cardview.widget.CardView>
+
+        <!-- Enhanced Time Card -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/time_card"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/card_height_medium"
+            android:layout_weight="1"
+            android:layout_marginStart="@dimen/spacing_medium"
+            app:cardCornerRadius="@dimen/card_radius_xxlarge"
+            app:cardElevation="@dimen/elevation_large"
+            app:cardBackgroundColor="@color/card_dark">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="@dimen/spacing_large">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="⏱️"
+                    android:textSize="@dimen/icon_size_normal"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintStart_toStartOf="parent" />
+
+                <TextView
+                    android:id="@+id/ride_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="00:00"
+                    android:textSize="@dimen/text_size_title"
+                    android:textColor="@color/text_primary"
+                    android:textStyle="bold"
+                    android:fontFamily="sans-serif-black"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintBottom_toTopOf="@id/ride_label" />
+
+                <TextView
+                    android:id="@+id/ride_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ride Time"
+                    android:textSize="@dimen/text_size_tiny"
+                    android:textColor="@color/text_secondary"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+
+    <!-- Enhanced Blind Spot Warnings -->
+    <LinearLayout
+        android:id="@+id/blind_spot_container"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="@dimen/spacing_xlarge"
+        android:layout_marginStart="@dimen/spacing_xlarge"
+        android:layout_marginEnd="@dimen/spacing_xlarge"
+        android:baselineAligned="false"
+        app:layout_constraintTop_toBottomOf="@id/info_grid"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/blind_spot_left"
+            android:layout_width="0dp"
+            android:layout_height="80dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacing_medium"
+            android:visibility="gone"
+            app:cardCornerRadius="@dimen/card_radius_xlarge"
+            app:cardElevation="@dimen/elevation_xlarge"
+            app:cardBackgroundColor="@color/error_red">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="⚠️"
+                    android:textSize="@dimen/icon_size_normal" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LEFT"
+                    android:textSize="@dimen/text_size_normal"
+                    android:textColor="@color/text_primary"
+                    android:textStyle="bold"
+                    android:fontFamily="sans-serif-black"
+                    android:layout_marginTop="@dimen/spacing_tiny" />
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/blind_spot_right"
+            android:layout_width="0dp"
+            android:layout_height="80dp"
+            android:layout_weight="1"
+            android:layout_marginStart="@dimen/spacing_medium"
+            android:visibility="gone"
+            app:cardCornerRadius="@dimen/card_radius_xlarge"
+            app:cardElevation="@dimen/elevation_xlarge"
+            app:cardBackgroundColor="@color/error_red">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="⚠️"
+                    android:textSize="@dimen/icon_size_normal" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="RIGHT"
+                    android:textSize="@dimen/text_size_normal"
+                    android:textColor="@color/text_primary"
+                    android:textStyle="bold"
+                    android:fontFamily="sans-serif-black"
+                    android:layout_marginTop="@dimen/spacing_tiny" />
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+
+    <!-- Enhanced Action Buttons -->
+    <Button
+        android:id="@+id/connect_btn"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/button_height_xlarge"
+        android:text="Connect Helmet"
+        android:textSize="@dimen/text_size_medium"
+        android:textColor="@color/text_primary"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-black"
+        android:background="@drawable/button_gradient_primary"
+        android:elevation="@dimen/elevation_large"
+        android:stateListAnimator="@animator/button_elevation"
+        android:layout_marginTop="@dimen/spacing_xxlarge"
+        android:layout_marginStart="@dimen/spacing_xlarge"
+        android:layout_marginEnd="@dimen/spacing_xlarge"
+        app:layout_constraintTop_toBottomOf="@id/blind_spot_container"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/spacing_medium"
+        android:layout_marginStart="@dimen/spacing_xlarge"
+        android:layout_marginEnd="@dimen/spacing_xlarge"
+        android:layout_marginBottom="@dimen/spacing_xlarge"
+        android:baselineAligned="false"
+        app:layout_constraintTop_toBottomOf="@id/connect_btn"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <Button
+            android:id="@+id/find_helmet_btn"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/button_height_xlarge"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/spacing_small"
+            android:text="🔍 Find"
+            android:textSize="@dimen/text_size_normal"
+            android:textColor="@color/text_primary"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-black"
+            android:background="@drawable/button_gradient_secondary"
+            android:elevation="@dimen/elevation_medium"
+            android:stateListAnimator="@animator/button_elevation"
+            android:enabled="false" />
+
+        <Button
+            android:id="@+id/settings_btn"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/button_height_xlarge"
+            android:layout_weight="1"
+            android:layout_marginStart="@dimen/spacing_small"
+            android:text="⚙️ Settings"
+            android:textSize="@dimen/text_size_normal"
+            android:textColor="@color/text_primary"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-black"
+            android:background="@drawable/button_gradient_secondary"
+            android:elevation="@dimen/elevation_medium"
+            android:stateListAnimator="@animator/button_elevation" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

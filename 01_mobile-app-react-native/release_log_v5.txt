@@ -1,0 +1,1142 @@
+Configuration on demand is an incubating feature.
+> Task :gradle-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:jar UP-TO-DATE
+> Task :gradle-plugin:inspectClassesForKotlinIC UP-TO-DATE
+
+> Configure project :react-native-firebase_app
+:react-native-firebase_app package.json found at C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\@react-native-firebase\app\package.json
+:react-native-firebase_app:firebase.bom using default value: 32.8.1
+:react-native-firebase_app:play.play-services-auth using default value: 21.0.0
+:react-native-firebase_app package.json found at C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\@react-native-firebase\app\package.json
+:react-native-firebase_app:version set from package.json: 19.3.0 (19,3,0 - 19003000)
+:react-native-firebase_app:android.compileSdk using custom value: 34
+:react-native-firebase_app:android.targetSdk using custom value: 34
+:react-native-firebase_app:android.minSdk using custom value: 23
+:react-native-firebase_app:reactNativeAndroidDir C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\react-native\android
+
+> Configure project :react-native-firebase_auth
+:react-native-firebase_auth package.json found at C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\@react-native-firebase\auth\package.json
+:react-native-firebase_app package.json found at C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\@react-native-firebase\app\package.json
+:react-native-firebase_auth:firebase.bom using default value: 32.8.1
+:react-native-firebase_auth package.json found at C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\@react-native-firebase\auth\package.json
+:react-native-firebase_auth:version set from package.json: 19.3.0 (19,3,0 - 19003000)
+:react-native-firebase_auth:android.compileSdk using custom value: 34
+:react-native-firebase_auth:android.targetSdk using custom value: 34
+:react-native-firebase_auth:android.minSdk using custom value: 23
+:react-native-firebase_auth:reactNativeAndroidDir C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\react-native\android
+
+> Configure project :react-native-firebase_database
+:react-native-firebase_database package.json found at C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\@react-native-firebase\database\package.json
+:react-native-firebase_app package.json found at C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\@react-native-firebase\app\package.json
+:react-native-firebase_database:firebase.bom using default value: 32.8.1
+:react-native-firebase_database package.json found at C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\@react-native-firebase\database\package.json
+:react-native-firebase_database:version set from package.json: 19.3.0 (19,3,0 - 19003000)
+:react-native-firebase_database:android.compileSdk using custom value: 34
+:react-native-firebase_database:android.targetSdk using custom value: 34
+:react-native-firebase_database:android.minSdk using custom value: 23
+:react-native-firebase_database:reactNativeAndroidDir C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\react-native\android
+
+> Task :react-native-firebase_auth:preBuild UP-TO-DATE
+> Task :react-native-screens:preBuild UP-TO-DATE
+> Task :react-native-community_geolocation:preBuild UP-TO-DATE
+> Task :react-native-sound:preBuild UP-TO-DATE
+> Task :react-native-firebase_app:preBuild UP-TO-DATE
+> Task :react-native-community_netinfo:preBuild UP-TO-DATE
+> Task :react-native-async-storage_async-storage:preBuild UP-TO-DATE
+> Task :react-native-ble-plx:preBuild UP-TO-DATE
+> Task :react-native-vector-icons:preBuild UP-TO-DATE
+> Task :react-native-firebase_database:preBuild UP-TO-DATE
+> Task :react-native-safe-area-context:preBuild UP-TO-DATE
+> Task :react-native-gesture-handler:preBuild UP-TO-DATE
+> Task :react-native-sensors:preBuild UP-TO-DATE
+> Task :react-native-background-actions:preBuild UP-TO-DATE
+> Task :react-native-maps:preBuild UP-TO-DATE
+> Task :react-native-permissions:preBuild UP-TO-DATE
+> Task :react-native-community_netinfo:preReleaseBuild UP-TO-DATE
+> Task :react-native-sound:preReleaseBuild UP-TO-DATE
+> Task :react-native-community_geolocation:preReleaseBuild UP-TO-DATE
+> Task :react-native-firebase_auth:preReleaseBuild UP-TO-DATE
+> Task :react-native-firebase_app:preReleaseBuild UP-TO-DATE
+> Task :react-native-async-storage_async-storage:preReleaseBuild UP-TO-DATE
+> Task :react-native-ble-plx:preReleaseBuild UP-TO-DATE
+> Task :react-native-sensors:preReleaseBuild UP-TO-DATE
+> Task :react-native-gesture-handler:preReleaseBuild UP-TO-DATE
+> Task :react-native-screens:preReleaseBuild UP-TO-DATE
+> Task :react-native-background-actions:preReleaseBuild UP-TO-DATE
+> Task :react-native-maps:preReleaseBuild UP-TO-DATE
+> Task :react-native-permissions:preReleaseBuild UP-TO-DATE
+> Task :react-native-vector-icons:preReleaseBuild UP-TO-DATE
+> Task :react-native-firebase_database:preReleaseBuild UP-TO-DATE
+> Task :react-native-safe-area-context:preReleaseBuild UP-TO-DATE
+> Task :react-native-community_geolocation:writeReleaseAarMetadata
+> Task :react-native-community_netinfo:writeReleaseAarMetadata
+> Task :react-native-sound:writeReleaseAarMetadata
+> Task :react-native-firebase_auth:writeReleaseAarMetadata
+> Task :react-native-background-actions:writeReleaseAarMetadata
+> Task :react-native-sensors:writeReleaseAarMetadata
+> Task :react-native-gesture-handler:writeReleaseAarMetadata
+> Task :react-native-firebase_app:writeReleaseAarMetadata
+> Task :react-native-async-storage_async-storage:writeReleaseAarMetadata
+> Task :react-native-community_geolocation:generateReleaseResValues
+> Task :react-native-community_netinfo:generateReleaseResValues
+> Task :react-native-ble-plx:writeReleaseAarMetadata
+> Task :react-native-maps:writeReleaseAarMetadata
+> Task :react-native-vector-icons:writeReleaseAarMetadata
+> Task :react-native-permissions:writeReleaseAarMetadata
+> Task :react-native-screens:writeReleaseAarMetadata
+> Task :react-native-background-actions:generateReleaseResValues
+> Task :react-native-firebase_app:generateReleaseResValues
+> Task :react-native-firebase_auth:generateReleaseResValues
+> Task :react-native-gesture-handler:generateReleaseResValues
+> Task :react-native-async-storage_async-storage:generateReleaseResValues
+> Task :react-native-sound:generateReleaseResValues
+> Task :react-native-sensors:generateReleaseResValues
+> Task :react-native-maps:generateReleaseResValues
+> Task :react-native-ble-plx:generateReleaseResValues
+> Task :react-native-firebase_database:writeReleaseAarMetadata
+> Task :react-native-safe-area-context:writeReleaseAarMetadata
+> Task :react-native-safe-area-context:generateReleaseResValues
+> Task :react-native-permissions:generateReleaseResValues
+> Task :react-native-screens:generateReleaseResValues
+> Task :react-native-vector-icons:generateReleaseResValues
+> Task :react-native-firebase_database:generateReleaseResValues
+> Task :react-native-community_geolocation:generateReleaseResources
+> Task :react-native-community_netinfo:generateReleaseResources
+> Task :react-native-background-actions:generateReleaseResources
+> Task :react-native-async-storage_async-storage:generateReleaseResources
+> Task :react-native-sensors:generateReleaseResources
+> Task :react-native-gesture-handler:generateReleaseResources
+> Task :react-native-maps:generateReleaseResources
+> Task :react-native-sound:generateReleaseResources
+> Task :react-native-firebase_app:generateReleaseResources
+> Task :react-native-safe-area-context:generateReleaseResources
+> Task :react-native-ble-plx:generateReleaseResources
+> Task :react-native-vector-icons:generateReleaseResources
+> Task :react-native-permissions:generateReleaseResources
+> Task :react-native-screens:generateReleaseResources
+> Task :react-native-firebase_auth:generateReleaseResources
+> Task :react-native-firebase_database:generateReleaseResources
+> Task :react-native-community_geolocation:packageReleaseResources
+> Task :react-native-community_netinfo:packageReleaseResources
+> Task :react-native-sensors:packageReleaseResources
+> Task :react-native-gesture-handler:packageReleaseResources
+> Task :react-native-community_geolocation:extractDeepLinksRelease
+> Task :react-native-community_netinfo:extractDeepLinksRelease
+> Task :react-native-async-storage_async-storage:packageReleaseResources
+> Task :react-native-sensors:extractDeepLinksRelease
+> Task :react-native-background-actions:packageReleaseResources
+> Task :react-native-maps:packageReleaseResources
+> Task :react-native-firebase_app:packageReleaseResources
+> Task :react-native-safe-area-context:packageReleaseResources
+> Task :react-native-gesture-handler:extractDeepLinksRelease
+> Task :react-native-sound:packageReleaseResources
+> Task :react-native-ble-plx:packageReleaseResources
+> Task :react-native-maps:extractDeepLinksRelease
+> Task :react-native-safe-area-context:extractDeepLinksRelease
+> Task :react-native-firebase_app:extractDeepLinksRelease
+> Task :react-native-vector-icons:packageReleaseResources
+> Task :react-native-firebase_auth:packageReleaseResources
+> Task :react-native-permissions:packageReleaseResources
+> Task :react-native-firebase_database:packageReleaseResources
+> Task :react-native-async-storage_async-storage:extractDeepLinksRelease
+> Task :react-native-background-actions:extractDeepLinksRelease
+> Task :react-native-ble-plx:extractDeepLinksRelease
+> Task :react-native-vector-icons:extractDeepLinksRelease
+> Task :react-native-firebase_auth:extractDeepLinksRelease
+> Task :react-native-permissions:extractDeepLinksRelease
+> Task :react-native-sound:extractDeepLinksRelease
+> Task :react-native-firebase_database:extractDeepLinksRelease
+> Task :react-native-community_geolocation:compileReleaseLibraryResources
+
+> Task :react-native-community_netinfo:processReleaseManifest
+package="com.reactnativecommunity.netinfo" found in source AndroidManifest.xml: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\@react-native-community\netinfo\android\src\main\AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.reactnativecommunity.netinfo" from the source AndroidManifest.xml: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\@react-native-community\netinfo\android\src\main\AndroidManifest.xml.
+
+> Task :react-native-sensors:processReleaseManifest
+package="com.sensors" found in source AndroidManifest.xml: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\react-native-sensors\android\src\main\AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.sensors" from the source AndroidManifest.xml: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\react-native-sensors\android\src\main\AndroidManifest.xml.
+
+> Task :react-native-sensors:compileReleaseLibraryResources
+
+> Task :react-native-community_geolocation:processReleaseManifest
+package="com.reactnativecommunity.geolocation" found in source AndroidManifest.xml: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\@react-native-community\geolocation\android\src\main\AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.reactnativecommunity.geolocation" from the source AndroidManifest.xml: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\@react-native-community\geolocation\android\src\main\AndroidManifest.xml.
+
+> Task :react-native-community_geolocation:parseReleaseLocalResources
+> Task :react-native-community_netinfo:compileReleaseLibraryResources
+
+> Task :react-native-safe-area-context:processReleaseManifest
+package="com.th3rdwave.safeareacontext" found in source AndroidManifest.xml: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\react-native-safe-area-context\android\src\main\AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.th3rdwave.safeareacontext" from the source AndroidManifest.xml: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\react-native-safe-area-context\android\src\main\AndroidManifest.xml.
+
+> Task :react-native-maps:processReleaseManifest
+package="com.rnmaps.maps" found in source AndroidManifest.xml: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\react-native-maps\android\src\main\AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.rnmaps.maps" from the source AndroidManifest.xml: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\react-native-maps\android\src\main\AndroidManifest.xml.
+
+> Task :react-native-firebase_app:processReleaseManifest
+package="io.invertase.firebase" found in source AndroidManifest.xml: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\@react-native-firebase\app\android\src\main\AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="io.invertase.firebase" from the source AndroidManifest.xml: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\@react-native-firebase\app\android\src\main\AndroidManifest.xml.
+
+> Task :react-native-gesture-handler:processReleaseManifest
+package="com.swmansion.gesturehandler" found in source AndroidManifest.xml: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\react-native-gesture-handler\android\src\main\AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.swmansion.gesturehandler" from the source AndroidManifest.xml: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\react-native-gesture-handler\android\src\main\AndroidManifest.xml.
+
+> Task :react-native-background-actions:compileReleaseLibraryResources
+> Task :react-native-async-storage_async-storage:compileReleaseLibraryResources
+> Task :react-native-gesture-handler:compileReleaseLibraryResources
+
+> Task :react-native-background-actions:processReleaseManifest
+package="com.asterinet.react.bgactions" found in source AndroidManifest.xml: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\react-native-background-actions\android\src\main\AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.asterinet.react.bgactions" from the source AndroidManifest.xml: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\react-native-background-actions\android\src\main\AndroidManifest.xml.
+
+> Task :react-native-vector-icons:processReleaseManifest
+package="com.oblador.vectoricons" found in source AndroidManifest.xml: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\react-native-vector-icons\android\src\main\AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.oblador.vectoricons" from the source AndroidManifest.xml: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\react-native-vector-icons\android\src\main\AndroidManifest.xml.
+
+> Task :react-native-firebase_auth:compileReleaseLibraryResources
+
+> Task :react-native-async-storage_async-storage:processReleaseManifest
+package="com.reactnativecommunity.asyncstorage" found in source AndroidManifest.xml: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\@react-native-async-storage\async-storage\android\src\main\AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.reactnativecommunity.asyncstorage" from the source AndroidManifest.xml: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\@react-native-async-storage\async-storage\android\src\main\AndroidManifest.xml.
+
+> Task :react-native-firebase_auth:processReleaseManifest
+package="io.invertase.firebase.auth" found in source AndroidManifest.xml: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\@react-native-firebase\auth\android\src\main\AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="io.invertase.firebase.auth" from the source AndroidManifest.xml: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\@react-native-firebase\auth\android\src\main\AndroidManifest.xml.
+
+> Task :react-native-ble-plx:compileReleaseLibraryResources
+> Task :react-native-firebase_app:compileReleaseLibraryResources
+> Task :react-native-background-actions:parseReleaseLocalResources
+> Task :react-native-async-storage_async-storage:parseReleaseLocalResources
+> Task :react-native-firebase_database:compileReleaseLibraryResources
+> Task :react-native-gesture-handler:parseReleaseLocalResources
+
+> Task :react-native-firebase_database:processReleaseManifest
+package="io.invertase.firebase.database" found in source AndroidManifest.xml: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\@react-native-firebase\database\android\src\main\AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="io.invertase.firebase.database" from the source AndroidManifest.xml: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\@react-native-firebase\database\android\src\main\AndroidManifest.xml.
+
+> Task :react-native-permissions:processReleaseManifest
+
+> Task :react-native-sound:processReleaseManifest
+package="com.zmxv.RNSound" found in source AndroidManifest.xml: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\react-native-sound\android\src\main\AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.zmxv.RNSound" from the source AndroidManifest.xml: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\react-native-sound\android\src\main\AndroidManifest.xml.
+
+> Task :react-native-maps:compileReleaseLibraryResources
+> Task :react-native-safe-area-context:compileReleaseLibraryResources
+> Task :react-native-firebase_auth:parseReleaseLocalResources
+> Task :react-native-permissions:compileReleaseLibraryResources
+> Task :app:buildKotlinToolingMetadata
+> Task :react-native-ble-plx:processReleaseManifest
+> Task :app:generateCodegenSchemaFromJavaScript SKIPPED
+> Task :app:generateCodegenArtifactsFromSchema SKIPPED
+> Task :react-native-sensors:parseReleaseLocalResources
+> Task :react-native-firebase_database:parseReleaseLocalResources
+> Task :react-native-sound:compileReleaseLibraryResources
+> Task :react-native-community_netinfo:parseReleaseLocalResources
+> Task :react-native-firebase_app:parseReleaseLocalResources
+> Task :react-native-community_geolocation:generateReleaseRFile
+> Task :react-native-maps:parseReleaseLocalResources
+> Task :react-native-permissions:parseReleaseLocalResources
+> Task :react-native-vector-icons:compileReleaseLibraryResources
+> Task :react-native-ble-plx:generateReleaseBuildConfig
+> Task :react-native-ble-plx:parseReleaseLocalResources
+> Task :react-native-community_netinfo:generateReleaseBuildConfig
+> Task :react-native-safe-area-context:parseReleaseLocalResources
+> Task :react-native-sound:parseReleaseLocalResources
+> Task :react-native-community_geolocation:generateReleaseBuildConfig
+> Task :react-native-background-actions:generateReleaseRFile
+> Task :react-native-maps:generateReleaseBuildConfig
+> Task :react-native-permissions:generateReleaseBuildConfig
+> Task :app:generatePackageList
+> Task :app:preBuild
+> Task :app:preReleaseBuild
+> Task :react-native-gesture-handler:generateReleaseRFile
+> Task :react-native-ble-plx:javaPreCompileRelease
+> Task :react-native-vector-icons:parseReleaseLocalResources
+> Task :react-native-async-storage_async-storage:generateReleaseRFile
+> Task :react-native-community_geolocation:javaPreCompileRelease
+> Task :react-native-background-actions:generateReleaseBuildConfig
+> Task :react-native-gesture-handler:generateReleaseBuildConfig
+> Task :react-native-safe-area-context:generateReleaseBuildConfig
+> Task :react-native-firebase_database:generateReleaseRFile
+> Task :react-native-firebase_app:generateReleaseRFile
+> Task :app:generateReleaseBuildConfig
+> Task :react-native-firebase_app:generateReleaseBuildConfig
+> Task :react-native-firebase_auth:generateReleaseRFile
+> Task :react-native-sensors:generateReleaseRFile
+> Task :react-native-sound:generateReleaseRFile
+> Task :react-native-community_netinfo:javaPreCompileRelease
+> Task :react-native-background-actions:javaPreCompileRelease
+> Task :react-native-maps:generateReleaseRFile
+> Task :react-native-async-storage_async-storage:generateReleaseBuildConfig
+> Task :react-native-ble-plx:processReleaseJavaRes NO-SOURCE
+> Task :react-native-firebase_app:javaPreCompileRelease
+> Task :react-native-firebase_database:generateReleaseBuildConfig
+> Task :react-native-community_netinfo:generateReleaseRFile
+> Task :react-native-maps:javaPreCompileRelease
+> Task :react-native-ble-plx:generateReleaseRFile
+> Task :react-native-permissions:generateReleaseRFile
+> Task :react-native-vector-icons:generateReleaseRFile
+> Task :react-native-permissions:processReleaseJavaRes NO-SOURCE
+> Task :react-native-permissions:javaPreCompileRelease
+> Task :react-native-firebase_database:processReleaseJavaRes NO-SOURCE
+> Task :react-native-firebase_database:javaPreCompileRelease
+> Task :react-native-screens:packageReleaseResources
+> Task :react-native-async-storage_async-storage:processReleaseJavaRes NO-SOURCE
+> Task :react-native-vector-icons:generateReleaseBuildConfig
+> Task :react-native-sensors:generateReleaseBuildConfig
+> Task :react-native-sound:generateReleaseBuildConfig
+> Task :react-native-async-storage_async-storage:javaPreCompileRelease
+> Task :app:checkReleaseAarMetadata
+> Task :react-native-sound:processReleaseJavaRes NO-SOURCE
+> Task :react-native-ble-plx:extractProguardFiles
+> Task :react-native-sensors:processReleaseJavaRes NO-SOURCE
+> Task :react-native-safe-area-context:javaPreCompileRelease
+> Task :react-native-sound:javaPreCompileRelease
+> Task :react-native-sensors:javaPreCompileRelease
+> Task :react-native-vector-icons:javaPreCompileRelease
+> Task :react-native-safe-area-context:generateReleaseRFile
+> Task :react-native-permissions:extractProguardFiles
+> Task :react-native-firebase_database:extractProguardFiles
+> Task :react-native-firebase_database:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-sensors:extractProguardFiles
+> Task :react-native-sound:extractProguardFiles
+> Task :react-native-firebase_database:mergeReleaseJniLibFolders
+> Task :react-native-firebase_database:mergeReleaseNativeLibs NO-SOURCE
+> Task :react-native-firebase_database:stripReleaseDebugSymbols NO-SOURCE
+> Task :react-native-async-storage_async-storage:extractProguardFiles
+> Task :react-native-firebase_database:extractDeepLinksForAarRelease UP-TO-DATE
+> Task :react-native-firebase_database:copyReleaseJniLibsProjectAndLocalJars
+> Task :react-native-safe-area-context:extractProguardFiles
+> Task :react-native-firebase_auth:generateReleaseBuildConfig
+> Task :react-native-firebase_database:mergeReleaseShaders
+> Task :react-native-firebase_database:compileReleaseShaders NO-SOURCE
+> Task :react-native-firebase_database:generateReleaseAssets UP-TO-DATE
+> Task :react-native-firebase_database:packageReleaseAssets
+> Task :react-native-firebase_database:prepareReleaseArtProfile UP-TO-DATE
+> Task :react-native-firebase_auth:processReleaseJavaRes NO-SOURCE
+> Task :react-native-screens:extractDeepLinksRelease
+> Task :react-native-firebase_database:writeReleaseLintModelMetadata
+> Task :react-native-firebase_auth:javaPreCompileRelease
+> Task :react-native-firebase_auth:extractProguardFiles
+> Task :react-native-firebase_auth:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-gesture-handler:javaPreCompileRelease
+> Task :react-native-firebase_database:copyReleaseJniLibsProjectOnly
+> Task :react-native-firebase_database:mergeReleaseJavaResource
+> Task :react-native-firebase_auth:mergeReleaseJniLibFolders
+> Task :react-native-firebase_database:mapReleaseSourceSetPaths
+> Task :react-native-firebase_auth:mergeReleaseNativeLibs NO-SOURCE
+> Task :react-native-firebase_auth:stripReleaseDebugSymbols NO-SOURCE
+> Task :react-native-firebase_auth:extractDeepLinksForAarRelease UP-TO-DATE
+> Task :react-native-firebase_auth:copyReleaseJniLibsProjectAndLocalJars
+> Task :react-native-firebase_auth:mergeReleaseShaders
+> Task :react-native-firebase_auth:compileReleaseShaders NO-SOURCE
+> Task :react-native-firebase_auth:generateReleaseAssets UP-TO-DATE
+> Task :react-native-firebase_auth:packageReleaseAssets
+> Task :react-native-gesture-handler:extractProguardFiles
+> Task :react-native-firebase_auth:prepareReleaseArtProfile UP-TO-DATE
+> Task :react-native-gesture-handler:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-firebase_auth:mergeReleaseJavaResource
+> Task :react-native-firebase_auth:writeReleaseLintModelMetadata
+> Task :react-native-gesture-handler:mergeReleaseJniLibFolders
+> Task :react-native-gesture-handler:mergeReleaseNativeLibs NO-SOURCE
+> Task :react-native-gesture-handler:stripReleaseDebugSymbols NO-SOURCE
+> Task :react-native-screens:generateReleaseBuildConfig
+
+> Task :react-native-screens:processReleaseManifest
+package="com.swmansion.rnscreens" found in source AndroidManifest.xml: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\react-native-screens\android\src\main\AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.swmansion.rnscreens" from the source AndroidManifest.xml: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\react-native-screens\android\src\main\AndroidManifest.xml.
+
+> Task :react-native-screens:javaPreCompileRelease
+> Task :react-native-screens:extractProguardFiles
+> Task :react-native-firebase_auth:copyReleaseJniLibsProjectOnly
+> Task :react-native-safe-area-context:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-screens:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-gesture-handler:extractDeepLinksForAarRelease UP-TO-DATE
+> Task :react-native-gesture-handler:copyReleaseJniLibsProjectAndLocalJars
+> Task :react-native-screens:parseReleaseLocalResources
+> Task :react-native-gesture-handler:mergeReleaseShaders
+> Task :react-native-gesture-handler:compileReleaseShaders NO-SOURCE
+> Task :react-native-gesture-handler:generateReleaseAssets UP-TO-DATE
+> Task :react-native-firebase_auth:mapReleaseSourceSetPaths
+> Task :react-native-gesture-handler:packageReleaseAssets
+> Task :react-native-screens:compileReleaseLibraryResources
+> Task :react-native-gesture-handler:prepareReleaseArtProfile UP-TO-DATE
+> Task :react-native-safe-area-context:mergeReleaseJniLibFolders
+> Task :react-native-gesture-handler:writeReleaseLintModelMetadata
+> Task :react-native-safe-area-context:mergeReleaseNativeLibs NO-SOURCE
+> Task :react-native-safe-area-context:stripReleaseDebugSymbols NO-SOURCE
+> Task :react-native-gesture-handler:copyReleaseJniLibsProjectOnly
+> Task :react-native-safe-area-context:copyReleaseJniLibsProjectAndLocalJars
+> Task :react-native-safe-area-context:extractDeepLinksForAarRelease UP-TO-DATE
+> Task :react-native-gesture-handler:mapReleaseSourceSetPaths
+> Task :react-native-safe-area-context:mergeReleaseShaders
+> Task :react-native-safe-area-context:compileReleaseShaders NO-SOURCE
+> Task :react-native-safe-area-context:generateReleaseAssets UP-TO-DATE
+> Task :react-native-safe-area-context:packageReleaseAssets
+> Task :react-native-safe-area-context:prepareReleaseArtProfile UP-TO-DATE
+> Task :react-native-safe-area-context:writeReleaseLintModelMetadata
+> Task :react-native-safe-area-context:copyReleaseJniLibsProjectOnly
+> Task :react-native-screens:configureCMakeRelWithDebInfo[arm64-v8a]
+> Task :react-native-safe-area-context:mapReleaseSourceSetPaths
+> Task :react-native-screens:generateReleaseRFile
+> Task :react-native-sensors:compileReleaseJavaWithJavac
+> Task :react-native-background-actions:compileReleaseJavaWithJavac
+> Task :react-native-sensors:bundleLibCompileToJarRelease
+> Task :react-native-sensors:bundleLibRuntimeToJarRelease
+> Task :react-native-background-actions:bundleLibCompileToJarRelease
+> Task :react-native-sensors:createFullJarRelease
+> Task :react-native-background-actions:processReleaseJavaRes NO-SOURCE
+> Task :react-native-background-actions:bundleLibRuntimeToJarRelease
+> Task :react-native-background-actions:extractProguardFiles
+> Task :react-native-background-actions:createFullJarRelease
+> Task :react-native-sensors:generateReleaseLintModel
+> Task :react-native-background-actions:generateReleaseLintModel
+> Task :react-native-sensors:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-background-actions:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-background-actions:mergeReleaseJniLibFolders
+> Task :react-native-sensors:mergeReleaseJniLibFolders
+> Task :react-native-background-actions:mergeReleaseNativeLibs NO-SOURCE
+> Task :react-native-sensors:mergeReleaseNativeLibs NO-SOURCE
+> Task :react-native-background-actions:stripReleaseDebugSymbols NO-SOURCE
+> Task :react-native-sensors:stripReleaseDebugSymbols NO-SOURCE
+> Task :react-native-sensors:copyReleaseJniLibsProjectAndLocalJars
+> Task :react-native-background-actions:copyReleaseJniLibsProjectAndLocalJars
+> Task :react-native-background-actions:extractDeepLinksForAarRelease UP-TO-DATE
+> Task :react-native-sensors:extractDeepLinksForAarRelease UP-TO-DATE
+> Task :react-native-sensors:extractReleaseAnnotations
+> Task :react-native-sensors:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+> Task :react-native-background-actions:extractReleaseAnnotations
+> Task :react-native-sensors:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :react-native-background-actions:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+> Task :react-native-background-actions:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :react-native-sensors:mergeReleaseShaders
+> Task :react-native-background-actions:mergeReleaseShaders
+> Task :react-native-sensors:compileReleaseShaders NO-SOURCE
+> Task :react-native-sensors:generateReleaseAssets UP-TO-DATE
+> Task :react-native-background-actions:compileReleaseShaders NO-SOURCE
+> Task :react-native-background-actions:generateReleaseAssets UP-TO-DATE
+> Task :react-native-sensors:packageReleaseAssets
+> Task :react-native-background-actions:packageReleaseAssets
+> Task :react-native-sensors:prepareReleaseArtProfile UP-TO-DATE
+> Task :react-native-background-actions:prepareReleaseArtProfile UP-TO-DATE
+> Task :react-native-sensors:mergeReleaseJavaResource
+> Task :react-native-background-actions:mergeReleaseJavaResource
+> Task :react-native-sensors:syncReleaseLibJars
+> Task :react-native-sensors:bundleReleaseLocalLintAar
+> Task :react-native-background-actions:syncReleaseLibJars
+> Task :react-native-background-actions:bundleReleaseLocalLintAar
+
+> Task :react-native-vector-icons:compileReleaseJavaWithJavac
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :react-native-vector-icons:bundleLibCompileToJarRelease
+> Task :react-native-vector-icons:bundleLibRuntimeToJarRelease
+> Task :react-native-vector-icons:processReleaseJavaRes NO-SOURCE
+> Task :react-native-vector-icons:createFullJarRelease
+> Task :react-native-vector-icons:extractProguardFiles
+> Task :react-native-background-actions:writeReleaseLintModelMetadata
+> Task :react-native-sensors:writeReleaseLintModelMetadata
+> Task :react-native-background-actions:generateReleaseLintVitalModel
+> Task :react-native-vector-icons:generateReleaseLintModel
+> Task :react-native-vector-icons:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-vector-icons:mergeReleaseJniLibFolders
+> Task :react-native-vector-icons:mergeReleaseNativeLibs NO-SOURCE
+> Task :react-native-vector-icons:stripReleaseDebugSymbols NO-SOURCE
+> Task :react-native-sensors:generateReleaseLintVitalModel
+> Task :react-native-background-actions:copyReleaseJniLibsProjectOnly
+> Task :react-native-vector-icons:extractDeepLinksForAarRelease UP-TO-DATE
+> Task :react-native-vector-icons:copyReleaseJniLibsProjectAndLocalJars
+
+> Task :react-native-sound:compileReleaseJavaWithJavac
+Note: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\react-native-sound\android\src\main\java\com\zmxv\RNSound\RNSoundModule.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :react-native-sensors:copyReleaseJniLibsProjectOnly
+
+> Task :react-native-firebase_app:compileReleaseJavaWithJavac
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :react-native-vector-icons:extractReleaseAnnotations
+> Task :react-native-sound:bundleLibCompileToJarRelease
+> Task :react-native-vector-icons:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+> Task :react-native-vector-icons:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :react-native-vector-icons:mergeReleaseShaders
+> Task :react-native-firebase_app:bundleLibRuntimeToJarRelease
+> Task :react-native-firebase_app:processReleaseJavaRes NO-SOURCE
+> Task :react-native-firebase_app:bundleLibCompileToJarRelease
+> Task :react-native-firebase_app:createFullJarRelease
+> Task :react-native-firebase_app:extractProguardFiles
+> Task :react-native-sound:generateReleaseLintModel
+> Task :react-native-sound:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-vector-icons:compileReleaseShaders NO-SOURCE
+> Task :react-native-vector-icons:generateReleaseAssets UP-TO-DATE
+> Task :react-native-sound:bundleLibRuntimeToJarRelease
+> Task :react-native-vector-icons:packageReleaseAssets
+> Task :react-native-vector-icons:prepareReleaseArtProfile UP-TO-DATE
+> Task :react-native-vector-icons:mergeReleaseJavaResource
+
+> Task :react-native-permissions:compileReleaseJavaWithJavac
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :react-native-sound:createFullJarRelease
+> Task :react-native-vector-icons:syncReleaseLibJars
+
+> Task :react-native-community_netinfo:compileReleaseJavaWithJavac
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :react-native-firebase_app:generateReleaseLintModel
+> Task :react-native-sound:mergeReleaseJniLibFolders
+> Task :react-native-firebase_app:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-permissions:bundleLibCompileToJarRelease
+> Task :react-native-firebase_app:mergeReleaseJniLibFolders
+> Task :react-native-permissions:bundleLibRuntimeToJarRelease
+> Task :react-native-sound:mergeReleaseNativeLibs NO-SOURCE
+> Task :react-native-community_netinfo:processReleaseJavaRes NO-SOURCE
+> Task :react-native-permissions:createFullJarRelease
+> Task :react-native-vector-icons:bundleReleaseLocalLintAar
+> Task :react-native-community_netinfo:bundleLibCompileToJarRelease
+> Task :react-native-firebase_app:mergeReleaseNativeLibs NO-SOURCE
+> Task :react-native-sound:stripReleaseDebugSymbols NO-SOURCE
+> Task :react-native-firebase_app:stripReleaseDebugSymbols NO-SOURCE
+> Task :react-native-firebase_app:copyReleaseJniLibsProjectAndLocalJars
+> Task :react-native-community_netinfo:bundleLibRuntimeToJarRelease
+> Task :react-native-firebase_app:extractDeepLinksForAarRelease UP-TO-DATE
+> Task :react-native-sound:copyReleaseJniLibsProjectAndLocalJars
+> Task :react-native-sound:extractDeepLinksForAarRelease UP-TO-DATE
+> Task :react-native-community_netinfo:extractProguardFiles
+> Task :react-native-permissions:generateReleaseLintModel
+> Task :react-native-permissions:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-community_netinfo:createFullJarRelease
+> Task :react-native-sound:extractReleaseAnnotations
+> Task :react-native-sound:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+> Task :react-native-sound:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :react-native-permissions:mergeReleaseJniLibFolders
+> Task :react-native-permissions:mergeReleaseNativeLibs NO-SOURCE
+> Task :react-native-permissions:stripReleaseDebugSymbols NO-SOURCE
+> Task :react-native-firebase_app:extractReleaseAnnotations
+> Task :react-native-firebase_app:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+> Task :react-native-firebase_app:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :react-native-firebase_app:mergeReleaseShaders
+> Task :react-native-firebase_app:compileReleaseShaders NO-SOURCE
+> Task :react-native-firebase_app:generateReleaseAssets UP-TO-DATE
+> Task :react-native-permissions:copyReleaseJniLibsProjectAndLocalJars
+> Task :react-native-permissions:extractDeepLinksForAarRelease UP-TO-DATE
+> Task :react-native-sound:mergeReleaseShaders
+> Task :react-native-sound:compileReleaseShaders NO-SOURCE
+> Task :react-native-sound:generateReleaseAssets UP-TO-DATE
+> Task :react-native-firebase_app:packageReleaseAssets
+> Task :react-native-firebase_app:prepareReleaseArtProfile UP-TO-DATE
+> Task :react-native-permissions:extractReleaseAnnotations
+> Task :react-native-permissions:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+> Task :react-native-permissions:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :react-native-permissions:mergeReleaseShaders
+> Task :react-native-community_netinfo:generateReleaseLintModel
+> Task :react-native-permissions:compileReleaseShaders NO-SOURCE
+> Task :react-native-permissions:generateReleaseAssets UP-TO-DATE
+> Task :react-native-community_netinfo:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-sound:packageReleaseAssets
+> Task :react-native-sound:prepareReleaseArtProfile UP-TO-DATE
+> Task :react-native-firebase_app:mergeReleaseJavaResource
+> Task :react-native-permissions:packageReleaseAssets
+> Task :react-native-permissions:prepareReleaseArtProfile UP-TO-DATE
+> Task :react-native-community_netinfo:mergeReleaseJniLibFolders
+> Task :react-native-sound:mergeReleaseJavaResource
+> Task :react-native-community_netinfo:mergeReleaseNativeLibs NO-SOURCE
+> Task :react-native-community_netinfo:stripReleaseDebugSymbols NO-SOURCE
+> Task :react-native-permissions:mergeReleaseJavaResource
+> Task :react-native-community_netinfo:copyReleaseJniLibsProjectAndLocalJars
+> Task :react-native-community_netinfo:extractDeepLinksForAarRelease UP-TO-DATE
+> Task :react-native-sound:syncReleaseLibJars
+> Task :react-native-permissions:syncReleaseLibJars
+> Task :react-native-sound:bundleReleaseLocalLintAar
+> Task :react-native-firebase_app:syncReleaseLibJars
+> Task :react-native-permissions:bundleReleaseLocalLintAar
+> Task :react-native-community_netinfo:extractReleaseAnnotations
+> Task :react-native-community_netinfo:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+> Task :react-native-community_netinfo:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :react-native-sound:writeReleaseLintModelMetadata
+> Task :react-native-community_netinfo:mergeReleaseShaders
+> Task :react-native-firebase_app:bundleReleaseLocalLintAar
+> Task :react-native-permissions:writeReleaseLintModelMetadata
+> Task :react-native-community_netinfo:compileReleaseShaders NO-SOURCE
+> Task :react-native-community_netinfo:generateReleaseAssets UP-TO-DATE
+> Task :react-native-vector-icons:writeReleaseLintModelMetadata
+> Task :react-native-firebase_app:writeReleaseLintModelMetadata
+> Task :react-native-sound:generateReleaseLintVitalModel
+> Task :react-native-permissions:generateReleaseLintVitalModel
+> Task :react-native-firebase_app:generateReleaseLintVitalModel
+> Task :react-native-vector-icons:generateReleaseLintVitalModel
+> Task :react-native-firebase_app:copyReleaseJniLibsProjectOnly
+> Task :react-native-permissions:copyReleaseJniLibsProjectOnly
+> Task :react-native-community_netinfo:packageReleaseAssets
+> Task :react-native-community_netinfo:prepareReleaseArtProfile UP-TO-DATE
+> Task :react-native-vector-icons:copyReleaseJniLibsProjectOnly
+> Task :react-native-sound:copyReleaseJniLibsProjectOnly
+> Task :react-native-community_netinfo:writeReleaseLintModelMetadata
+> Task :react-native-community_netinfo:mergeReleaseJavaResource
+> Task :react-native-community_netinfo:generateReleaseLintVitalModel
+> Task :react-native-community_netinfo:syncReleaseLibJars
+> Task :react-native-community_netinfo:bundleReleaseLocalLintAar
+> Task :react-native-community_netinfo:copyReleaseJniLibsProjectOnly
+> Task :react-native-firebase_auth:mergeReleaseResources
+> Task :react-native-community_netinfo:bundleReleaseAar
+> Task :react-native-background-actions:bundleReleaseAar
+> Task :react-native-community_netinfo:mapReleaseSourceSetPaths
+> Task :react-native-background-actions:mapReleaseSourceSetPaths
+
+> Task :react-native-ble-plx:compileReleaseJavaWithJavac
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\react-native-ble-plx\android\src\main\java\com\bleplx\adapter\utils\RefreshGattCustomOperation.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :react-native-permissions:bundleReleaseAar
+> Task :react-native-permissions:mapReleaseSourceSetPaths
+> Task :react-native-firebase_app:bundleReleaseAar
+> Task :react-native-firebase_app:mapReleaseSourceSetPaths
+> Task :react-native-background-actions:lintVitalAnalyzeRelease
+> Task :react-native-sensors:bundleReleaseAar
+> Task :react-native-sensors:mapReleaseSourceSetPaths
+> Task :react-native-ble-plx:bundleLibCompileToJarRelease
+> Task :react-native-ble-plx:bundleLibRuntimeToJarRelease
+> Task :react-native-ble-plx:createFullJarRelease
+> Task :react-native-ble-plx:generateReleaseLintModel
+> Task :react-native-ble-plx:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-ble-plx:mergeReleaseJniLibFolders
+> Task :react-native-ble-plx:mergeReleaseNativeLibs NO-SOURCE
+> Task :react-native-ble-plx:stripReleaseDebugSymbols NO-SOURCE
+> Task :react-native-ble-plx:copyReleaseJniLibsProjectAndLocalJars
+> Task :react-native-ble-plx:extractDeepLinksForAarRelease UP-TO-DATE
+
+> Task :react-native-firebase_auth:compileReleaseJavaWithJavac
+Note: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\@react-native-firebase\auth\android\src\main\java\io\invertase\firebase\auth\ReactNativeFirebaseAuthModule.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\@react-native-firebase\auth\android\src\main\java\io\invertase\firebase\auth\ReactNativeFirebaseAuthModule.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :react-native-vector-icons:lintVitalAnalyzeRelease
+> Task :react-native-ble-plx:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+> Task :react-native-ble-plx:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :react-native-ble-plx:mergeReleaseShaders
+> Task :react-native-firebase_auth:bundleLibCompileToJarRelease
+> Task :react-native-ble-plx:compileReleaseShaders NO-SOURCE
+> Task :react-native-firebase_auth:generateReleaseLintModel
+> Task :react-native-firebase_auth:bundleLibRuntimeToJarRelease
+> Task :react-native-ble-plx:generateReleaseAssets UP-TO-DATE
+> Task :react-native-ble-plx:packageReleaseAssets
+> Task :react-native-ble-plx:prepareReleaseArtProfile UP-TO-DATE
+> Task :react-native-firebase_auth:extractReleaseAnnotations
+> Task :react-native-firebase_auth:createFullJarRelease
+> Task :react-native-firebase_auth:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+> Task :react-native-ble-plx:mergeReleaseJavaResource
+> Task :react-native-gesture-handler:mergeReleaseResources
+> Task :react-native-firebase_database:mergeReleaseResources
+> Task :react-native-firebase_auth:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :react-native-ble-plx:writeReleaseLintModelMetadata
+> Task :react-native-firebase_auth:syncReleaseLibJars
+> Task :react-native-firebase_auth:bundleReleaseLocalLintAar
+> Task :react-native-ble-plx:generateReleaseLintVitalModel
+> Task :react-native-ble-plx:copyReleaseJniLibsProjectOnly
+> Task :react-native-firebase_auth:generateReleaseLintVitalModel
+> Task :react-native-sound:lintVitalAnalyzeRelease
+> Task :react-native-sensors:lintVitalAnalyzeRelease
+> Task :react-native-ble-plx:extractReleaseAnnotations
+> Task :react-native-ble-plx:mapReleaseSourceSetPaths
+> Task :react-native-sound:bundleReleaseAar
+> Task :react-native-sound:mapReleaseSourceSetPaths
+> Task :react-native-ble-plx:syncReleaseLibJars
+> Task :react-native-firebase_auth:bundleReleaseAar
+
+> Task :react-native-community_geolocation:compileReleaseJavaWithJavac
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :react-native-ble-plx:bundleReleaseLocalLintAar
+> Task :react-native-ble-plx:bundleReleaseAar
+
+> Task :react-native-async-storage_async-storage:compileReleaseJavaWithJavac
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\@react-native-async-storage\async-storage\android\src\javaPackage\java\com\reactnativecommunity\asyncstorage\AsyncStoragePackage.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :react-native-community_netinfo:mergeReleaseResources
+
+> Task :react-native-firebase_database:compileReleaseJavaWithJavac
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\@react-native-firebase\database\android\src\reactnative\java\io\invertase\firebase\database\ReactNativeFirebaseDatabaseCommon.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :react-native-background-actions:mergeReleaseResources
+> Task :react-native-permissions:mergeReleaseResources
+> Task :react-native-firebase_database:generateReleaseLintModel
+> Task :react-native-sensors:mergeReleaseResources
+> Task :react-native-firebase_database:extractReleaseAnnotations
+> Task :react-native-firebase_database:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+> Task :react-native-firebase_database:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :react-native-firebase_auth:lintVitalAnalyzeRelease
+> Task :react-native-firebase_database:syncReleaseLibJars
+> Task :react-native-firebase_database:bundleReleaseLocalLintAar
+> Task :react-native-firebase_database:bundleLibRuntimeToJarRelease
+> Task :react-native-firebase_database:generateReleaseLintVitalModel
+> Task :react-native-firebase_database:createFullJarRelease
+> Task :react-native-firebase_database:bundleReleaseAar
+> Task :react-native-firebase_app:mergeReleaseResources
+> Task :react-native-ble-plx:mergeReleaseResources
+> Task :react-native-ble-plx:lintVitalAnalyzeRelease
+> Task :react-native-firebase_database:bundleLibCompileToJarRelease
+> Task :react-native-community_netinfo:lintVitalAnalyzeRelease
+
+> Task :app:createBundleReleaseJsAndAssets
+debug Reading Metro config from C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\metro.config.js
+
+> Task :react-native-safe-area-context:compileReleaseKotlin
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-safe-area-context/android/src/main/java/com/th3rdwave/safeareacontext/SafeAreaContextModule.kt:6:46 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-safe-area-context/android/src/main/java/com/th3rdwave/safeareacontext/SafeAreaContextModule.kt:8:2 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-safe-area-context/android/src/main/java/com/th3rdwave/safeareacontext/SafeAreaContextPackage.kt:6:46 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-safe-area-context/android/src/main/java/com/th3rdwave/safeareacontext/SafeAreaContextPackage.kt:25:51 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-safe-area-context/android/src/main/java/com/th3rdwave/safeareacontext/SafeAreaContextPackage.kt:27:11 'constructor ReactModuleInfo(String!, String!, Boolean, Boolean, Boolean, Boolean, Boolean)' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-safe-area-context/android/src/main/java/com/th3rdwave/safeareacontext/SafeAreaContextPackage.kt:33:27 'hasConstants: Boolean' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-safe-area-context/android/src/main/java/com/th3rdwave/safeareacontext/SafeAreaProviderManager.kt:4:46 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-safe-area-context/android/src/main/java/com/th3rdwave/safeareacontext/SafeAreaProviderManager.kt:11:2 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-safe-area-context/android/src/main/java/com/th3rdwave/safeareacontext/SafeAreaView.kt:59:23 'getter for uiImplementation: UIImplementation!' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-safe-area-context/android/src/main/java/com/th3rdwave/safeareacontext/SafeAreaViewManager.kt:4:46 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-safe-area-context/android/src/main/java/com/th3rdwave/safeareacontext/SafeAreaViewManager.kt:14:2 'ReactModule' is deprecated. Deprecated in Java
+
+> Task :react-native-sound:mergeReleaseResources
+
+> Task :react-native-maps:compileReleaseJavaWithJavac
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :react-native-safe-area-context:mergeReleaseResources
+> Task :react-native-firebase_app:lintVitalAnalyzeRelease
+> Task :react-native-vector-icons:bundleReleaseAar
+> Task :react-native-vector-icons:mapReleaseSourceSetPaths
+> Task :react-native-async-storage_async-storage:bundleLibCompileToJarRelease
+> Task :react-native-firebase_database:lintVitalAnalyzeRelease
+> Task :react-native-async-storage_async-storage:bundleLibRuntimeToJarRelease
+> Task :react-native-community_geolocation:bundleLibCompileToJarRelease
+> Task :react-native-community_geolocation:processReleaseJavaRes NO-SOURCE
+> Task :react-native-async-storage_async-storage:generateReleaseLintModel
+> Task :react-native-async-storage_async-storage:createFullJarRelease
+> Task :react-native-async-storage_async-storage:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-community_geolocation:bundleLibRuntimeToJarRelease
+> Task :react-native-async-storage_async-storage:mergeReleaseJniLibFolders
+> Task :react-native-async-storage_async-storage:mergeReleaseNativeLibs NO-SOURCE
+> Task :react-native-async-storage_async-storage:stripReleaseDebugSymbols NO-SOURCE
+> Task :react-native-permissions:lintVitalAnalyzeRelease
+> Task :react-native-async-storage_async-storage:copyReleaseJniLibsProjectAndLocalJars
+> Task :react-native-async-storage_async-storage:extractDeepLinksForAarRelease UP-TO-DATE
+> Task :react-native-community_geolocation:extractProguardFiles
+> Task :react-native-async-storage_async-storage:extractReleaseAnnotations
+> Task :react-native-async-storage_async-storage:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+> Task :react-native-async-storage_async-storage:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :react-native-async-storage_async-storage:mergeReleaseShaders
+> Task :react-native-maps:bundleLibRuntimeToJarRelease
+> Task :react-native-maps:processReleaseJavaRes NO-SOURCE
+> Task :react-native-maps:bundleLibCompileToJarRelease
+> Task :react-native-async-storage_async-storage:compileReleaseShaders NO-SOURCE
+> Task :react-native-async-storage_async-storage:generateReleaseAssets UP-TO-DATE
+> Task :react-native-maps:createFullJarRelease
+> Task :react-native-maps:extractProguardFiles
+> Task :react-native-community_geolocation:createFullJarRelease
+> Task :react-native-async-storage_async-storage:packageReleaseAssets
+> Task :react-native-async-storage_async-storage:prepareReleaseArtProfile UP-TO-DATE
+> Task :react-native-maps:generateReleaseLintModel
+> Task :react-native-maps:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-maps:mergeReleaseJniLibFolders
+> Task :react-native-maps:mergeReleaseNativeLibs NO-SOURCE
+> Task :react-native-maps:stripReleaseDebugSymbols NO-SOURCE
+> Task :react-native-async-storage_async-storage:mergeReleaseJavaResource
+> Task :react-native-maps:copyReleaseJniLibsProjectAndLocalJars
+> Task :react-native-maps:extractDeepLinksForAarRelease UP-TO-DATE
+> Task :react-native-maps:extractReleaseAnnotations
+> Task :react-native-maps:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+> Task :react-native-maps:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :react-native-screens:buildCMakeRelWithDebInfo[arm64-v8a]
+> Task :react-native-community_geolocation:generateReleaseLintModel
+> Task :react-native-community_geolocation:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-maps:mergeReleaseShaders
+> Task :react-native-maps:compileReleaseShaders NO-SOURCE
+> Task :react-native-maps:generateReleaseAssets UP-TO-DATE
+> Task :react-native-community_geolocation:mergeReleaseJniLibFolders
+> Task :react-native-community_geolocation:mergeReleaseNativeLibs NO-SOURCE
+> Task :react-native-community_geolocation:stripReleaseDebugSymbols NO-SOURCE
+> Task :react-native-maps:packageReleaseAssets
+> Task :react-native-maps:prepareReleaseArtProfile UP-TO-DATE
+> Task :react-native-community_geolocation:copyReleaseJniLibsProjectAndLocalJars
+> Task :react-native-community_geolocation:extractDeepLinksForAarRelease UP-TO-DATE
+> Task :react-native-async-storage_async-storage:syncReleaseLibJars
+> Task :react-native-maps:mergeReleaseJavaResource
+> Task :react-native-async-storage_async-storage:bundleReleaseLocalLintAar
+> Task :react-native-maps:syncReleaseLibJars
+> Task :react-native-community_geolocation:extractReleaseAnnotations
+> Task :react-native-community_geolocation:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+> Task :react-native-community_geolocation:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :react-native-maps:bundleReleaseLocalLintAar
+> Task :react-native-community_geolocation:mergeReleaseShaders
+> Task :react-native-community_geolocation:compileReleaseShaders NO-SOURCE
+> Task :react-native-community_geolocation:generateReleaseAssets UP-TO-DATE
+> Task :react-native-community_geolocation:packageReleaseAssets
+> Task :react-native-community_geolocation:prepareReleaseArtProfile UP-TO-DATE
+
+> Task :react-native-safe-area-context:compileReleaseJavaWithJavac
+Note: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\react-native-safe-area-context\android\src\paper\java\com\th3rdwave\safeareacontext\NativeSafeAreaContextSpec.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :react-native-community_geolocation:mergeReleaseJavaResource
+> Task :react-native-safe-area-context:bundleLibRuntimeToJarRelease
+> Task :react-native-safe-area-context:bundleLibCompileToJarRelease
+> Task :react-native-safe-area-context:processReleaseJavaRes
+> Task :react-native-community_geolocation:syncReleaseLibJars
+> Task :react-native-safe-area-context:createFullJarRelease
+> Task :react-native-community_geolocation:bundleReleaseLocalLintAar
+> Task :react-native-safe-area-context:generateReleaseLintModel
+> Task :react-native-async-storage_async-storage:writeReleaseLintModelMetadata
+> Task :react-native-safe-area-context:extractReleaseAnnotations
+> Task :react-native-safe-area-context:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+> Task :react-native-safe-area-context:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :react-native-screens:configureCMakeRelWithDebInfo[armeabi-v7a]
+> Task :react-native-safe-area-context:mergeReleaseJavaResource
+> Task :react-native-safe-area-context:syncReleaseLibJars
+> Task :react-native-safe-area-context:bundleReleaseLocalLintAar
+> Task :react-native-community_geolocation:writeReleaseLintModelMetadata
+> Task :react-native-maps:writeReleaseLintModelMetadata
+> Task :react-native-async-storage_async-storage:generateReleaseLintVitalModel
+> Task :react-native-community_geolocation:generateReleaseLintVitalModel
+> Task :react-native-maps:generateReleaseLintVitalModel
+> Task :react-native-safe-area-context:generateReleaseLintVitalModel
+> Task :react-native-async-storage_async-storage:copyReleaseJniLibsProjectOnly
+> Task :react-native-maps:copyReleaseJniLibsProjectOnly
+> Task :react-native-community_geolocation:copyReleaseJniLibsProjectOnly
+> Task :react-native-sound:verifyReleaseResources
+
+> Task :app:createBundleReleaseJsAndAssets
+warning: the transform cache was reset.
+                Welcome to Metro v0.80.12
+              Fast - Scalable - Integrated
+
+
+
+> Task :react-native-async-storage_async-storage:bundleReleaseAar
+> Task :react-native-community_geolocation:bundleReleaseAar
+> Task :react-native-async-storage_async-storage:mapReleaseSourceSetPaths
+> Task :react-native-community_geolocation:mapReleaseSourceSetPaths
+> Task :react-native-maps:bundleReleaseAar
+> Task :react-native-maps:mapReleaseSourceSetPaths
+> Task :react-native-community_geolocation:lintVitalAnalyzeRelease
+> Task :react-native-vector-icons:mergeReleaseResources
+> Task :react-native-safe-area-context:bundleReleaseAar
+> Task :react-native-maps:lintVitalAnalyzeRelease
+> Task :react-native-sound:assembleRelease
+> Task :react-native-maps:mergeReleaseResources
+> Task :react-native-gesture-handler:verifyReleaseResources
+> Task :react-native-async-storage_async-storage:lintVitalAnalyzeRelease
+> Task :react-native-community_netinfo:verifyReleaseResources
+> Task :react-native-community_netinfo:assembleRelease
+> Task :react-native-async-storage_async-storage:mergeReleaseResources
+> Task :react-native-permissions:verifyReleaseResources
+> Task :react-native-permissions:assembleRelease
+> Task :react-native-firebase_database:verifyReleaseResources
+> Task :react-native-firebase_database:assembleRelease
+> Task :react-native-firebase_auth:verifyReleaseResources
+> Task :react-native-firebase_auth:assembleRelease
+> Task :react-native-community_geolocation:mergeReleaseResources
+> Task :react-native-ble-plx:verifyReleaseResources
+> Task :react-native-ble-plx:assembleRelease
+> Task :react-native-screens:buildCMakeRelWithDebInfo[armeabi-v7a]
+> Task :react-native-screens:configureCMakeRelWithDebInfo[x86]
+> Task :react-native-safe-area-context:lintVitalAnalyzeRelease
+> Task :react-native-background-actions:verifyReleaseResources
+> Task :react-native-background-actions:assembleRelease
+> Task :react-native-sensors:verifyReleaseResources
+> Task :react-native-sensors:assembleRelease
+> Task :react-native-firebase_app:verifyReleaseResources
+> Task :react-native-firebase_app:assembleRelease
+> Task :react-native-vector-icons:verifyReleaseResources
+> Task :react-native-vector-icons:assembleRelease
+> Task :react-native-safe-area-context:verifyReleaseResources
+> Task :react-native-safe-area-context:assembleRelease
+> Task :react-native-maps:verifyReleaseResources
+> Task :react-native-maps:assembleRelease
+> Task :react-native-async-storage_async-storage:verifyReleaseResources
+> Task :react-native-async-storage_async-storage:assembleRelease
+> Task :react-native-community_geolocation:verifyReleaseResources
+> Task :react-native-community_geolocation:assembleRelease
+> Task :react-native-screens:buildCMakeRelWithDebInfo[x86]
+> Task :react-native-screens:configureCMakeRelWithDebInfo[x86_64]
+
+> Task :react-native-screens:compileReleaseKotlin
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ModalScreenViewManager.kt:3:46 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ModalScreenViewManager.kt:5:2 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/RNScreensPackage.kt:42:47 'constructor ReactModuleInfo(String!, String!, Boolean, Boolean, Boolean, Boolean, Boolean)' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenContainerViewManager.kt:5:46 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenContainerViewManager.kt:10:2 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackFragment.kt:65:27 'setter for targetElevation: Float' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackFragment.kt:128:27 'setter for targetElevation: Float' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackHeaderConfig.kt:86:34 'getter for systemWindowInsetTop: Int' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackHeaderConfig.kt:231:37 'setColorFilter(Int, PorterDuff.Mode): Unit' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackHeaderConfigViewManager.kt:7:46 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackHeaderConfigViewManager.kt:18:2 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackHeaderSubviewManager.kt:4:46 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackHeaderSubviewManager.kt:12:2 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackViewManager.kt:6:46 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackViewManager.kt:15:2 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenViewManager.kt:6:46 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenViewManager.kt:24:2 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenViewManager.kt:47:42 'setStateWrapper(StateWrapper!): Unit' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenWindowTraits.kt:135:47 'replaceSystemWindowInsets(Int, Int, Int, Int): WindowInsetsCompat' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenWindowTraits.kt:136:51 'getter for systemWindowInsetLeft: Int' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenWindowTraits.kt:138:51 'getter for systemWindowInsetRight: Int' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenWindowTraits.kt:139:51 'getter for systemWindowInsetBottom: Int' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreensModule.kt:7:46 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreensModule.kt:12:2 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/SearchBarManager.kt:6:46 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/SearchBarManager.kt:17:2 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/SearchBarManager.kt:100:22 Parameter 'view' is never used
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/SearchBarManager.kt:100:43 Parameter 'placeholder' is never used
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/SearchBarView.kt:147:43 Parameter 'flag' is never used
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/events/HeaderHeightChangeEvent.kt:6:44 'RCTEventEmitter' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/paper/java/com/swmansion/rnscreens/FabricEnabledViewGroup.kt:5:37 'FabricViewStateManager' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/paper/java/com/swmansion/rnscreens/FabricEnabledViewGroup.kt:9:48 'FabricViewStateManager' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/paper/java/com/swmansion/rnscreens/FabricEnabledViewGroup.kt:11:42 Parameter 'width' is never used
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/paper/java/com/swmansion/rnscreens/FabricEnabledViewGroup.kt:11:54 Parameter 'height' is never used
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-screens/android/src/paper/java/com/swmansion/rnscreens/FabricEnabledViewGroup.kt:11:67 Parameter 'headerHeight' is never used
+
+> Task :react-native-screens:buildCMakeRelWithDebInfo[x86_64]
+
+> Task :react-native-gesture-handler:compileReleaseKotlin
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/RNGestureHandlerPackage.kt:8:46 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/RNGestureHandlerPackage.kt:66:26 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/RNGestureHandlerPackage.kt:66:89 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/RNGestureHandlerPackage.kt:69:42 'constructor ReactModuleInfo(String!, String!, Boolean, Boolean, Boolean, Boolean, Boolean)' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/core/FlingGestureHandler.kt:25:26 Parameter 'event' is never used
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/RNGestureHandlerButtonViewManager.kt:26:46 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/RNGestureHandlerButtonViewManager.kt:38:2 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/RNGestureHandlerModule.kt:13:46 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/RNGestureHandlerRootViewManager.kt:3:46 'ReactModule' is deprecated. Deprecated in Java
+w: file:///C:/Users/asifr/.gemini/antigravity/scratch/helmet-safety-app/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/RNGestureHandlerRootViewManager.kt:15:2 'ReactModule' is deprecated. Deprecated in Java
+
+Note: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\node_modules\react-native-screens\android\src\paper\java\com\swmansion\rnscreens\NativeScreensModuleSpec.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+> Task :react-native-screens:compileReleaseJavaWithJavac
+
+> Task :react-native-screens:processReleaseJavaRes
+> Task :react-native-screens:bundleLibCompileToJarRelease
+> Task :react-native-screens:bundleLibRuntimeToJarRelease
+> Task :react-native-screens:generateReleaseLintModel
+> Task :react-native-screens:createFullJarRelease
+> Task :react-native-screens:mergeReleaseJniLibFolders
+> Task :react-native-screens:extractDeepLinksForAarRelease UP-TO-DATE
+> Task :react-native-screens:extractReleaseAnnotations
+> Task :react-native-screens:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+> Task :react-native-screens:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :react-native-screens:mergeReleaseNativeLibs
+> Task :react-native-screens:mergeReleaseShaders
+> Task :react-native-screens:compileReleaseShaders NO-SOURCE
+> Task :react-native-screens:generateReleaseAssets UP-TO-DATE
+> Task :react-native-screens:packageReleaseAssets
+> Task :react-native-screens:prepareReleaseArtProfile UP-TO-DATE
+> Task :react-native-screens:mergeReleaseJavaResource
+> Task :react-native-screens:syncReleaseLibJars
+> Task :react-native-screens:writeReleaseLintModelMetadata
+> Task :react-native-screens:stripReleaseDebugSymbols
+> Task :react-native-screens:generateReleaseLintVitalModel
+> Task :react-native-screens:copyReleaseJniLibsProjectAndLocalJars
+> Task :react-native-screens:mapReleaseSourceSetPaths
+> Task :react-native-screens:copyReleaseJniLibsProjectOnly
+> Task :react-native-screens:bundleReleaseLocalLintAar
+> Task :react-native-screens:bundleReleaseAar
+> Task :react-native-gesture-handler:compileReleaseJavaWithJavac
+> Task :react-native-gesture-handler:processReleaseJavaRes
+> Task :react-native-gesture-handler:bundleLibCompileToJarRelease
+> Task :react-native-gesture-handler:bundleLibRuntimeToJarRelease
+> Task :react-native-gesture-handler:generateReleaseLintModel
+> Task :react-native-gesture-handler:createFullJarRelease
+> Task :react-native-gesture-handler:extractReleaseAnnotations
+> Task :react-native-gesture-handler:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+> Task :react-native-gesture-handler:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :react-native-gesture-handler:mergeReleaseJavaResource
+> Task :react-native-gesture-handler:syncReleaseLibJars
+> Task :react-native-gesture-handler:bundleReleaseLocalLintAar
+> Task :react-native-gesture-handler:generateReleaseLintVitalModel
+> Task :react-native-gesture-handler:bundleReleaseAar
+> Task :react-native-gesture-handler:assembleRelease
+> Task :react-native-screens:mergeReleaseResources
+> Task :react-native-screens:verifyReleaseResources
+> Task :react-native-screens:assembleRelease
+> Task :react-native-screens:lintVitalAnalyzeRelease
+> Task :react-native-gesture-handler:lintVitalAnalyzeRelease
+
+> Task :app:createBundleReleaseJsAndAssets
+info Writing bundle output to: android\app\build\generated\assets\createBundleReleaseJsAndAssets\index.android.bundle
+info Writing sourcemap output to: android\app\build\intermediates\sourcemaps\react\release\index.android.bundle.packager.map
+info Done writing bundle output
+info Done writing sourcemap output
+info Copying 6 asset files
+info Done copying assets
+android\app\build\generated\assets\createBundleReleaseJsAndAssets\index.android.bundle:2511:18: warning: the variable "DebuggerInternal" was not declared in function "__shouldPauseOnThrow"
+          typeof DebuggerInternal !== 'undefined' &&
+                 ^~~~~~~~~~~~~~~~
+android\app\build\generated\assets\createBundleReleaseJsAndAssets\index.android.bundle:6165:7: warning: the variable "setTimeout" was not declared in function "logCapturedError"
+      setTimeout(function () {
+      ^~~~~~~~~~
+android\app\build\generated\assets\createBundleReleaseJsAndAssets\index.android.bundle:4134:108: warning: the variable "nativeFabricUIManager" was not declared in function "onChange"
+...lInstanceHandle ? (from && nativeFabricUIManager.setIsJSResponder(from.sta...
+                              ^~~~~~~~~~~~~~~~~~~~~
+android\app\build\generated\assets\createBundleReleaseJsAndAssets\index.android.bundle:4746:21: warning: the variable "clearTimeout" was not declared in anonymous function " 118#"
+    cancelTimeout = clearTimeout;
+                    ^~~~~~~~~~~~
+android\app\build\generated\assets\createBundleReleaseJsAndAssets\index.android.bundle:8496:30: warning: the variable "__REACT_DEVTOOLS_GLOBAL_HOOK__" was not declared in anonymous function " 118#"
+  if ("undefined" !== typeof __REACT_DEVTOOLS_GLOBAL_HOOK__) {
+                             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+android\app\build\generated\assets\createBundleReleaseJsAndAssets\index.android.bundle:10857:5: warning: the variable "setImmediate" was not declared in function "handleResolved"
+    setImmediate(function () {
+    ^~~~~~~~~~~~
+android\app\build\generated\assets\createBundleReleaseJsAndAssets\index.android.bundle:15132:12: warning: the variable "fetch" was not declared in anonymous function " 358#"
+    fetch: fetch,
+           ^~~~~
+android\app\build\generated\assets\createBundleReleaseJsAndAssets\index.android.bundle:15133:14: warning: the variable "Headers" was not declared in anonymous function " 358#"
+    Headers: Headers,
+             ^~~~~~~
+android\app\build\generated\assets\createBundleReleaseJsAndAssets\index.android.bundle:15134:14: warning: the variable "Request" was not declared in anonymous function " 358#"
+    Request: Request,
+             ^~~~~~~
+android\app\build\generated\assets\createBundleReleaseJsAndAssets\index.android.bundle:15135:15: warning: the variable "Response" was not declared in anonymous function " 358#"
+    Response: Response
+              ^~~~~~~~
+android\app\build\generated\assets\createBundleReleaseJsAndAssets\index.android.bundle:15292:24: warning: the variable "FileReader" was not declared in function "readBlobAsArrayBuffer"
+      var reader = new FileReader();
+                       ^~~~~~~~~~
+android\app\build\generated\assets\createBundleReleaseJsAndAssets\index.android.bundle:15343:36: warning: the variable "Blob" was not declared in anonymous function " 369#"
+        } else if (support.blob && Blob.prototype.isPrototypeOf(body)) {
+                                   ^~~~
+android\app\build\generated\assets\createBundleReleaseJsAndAssets\index.android.bundle:15345:40: warning: the variable "FormData" was not declared in anonymous function " 369#"
+        } else if (support.formData && FormData.prototype.isPrototypeOf(body)) {
+                                       ^~~~~~~~
+android\app\build\generated\assets\createBundleReleaseJsAndAssets\index.android.bundle:15347:44: warning: the variable "URLSearchParams" was not declared in anonymous function " 369#"
+...e if (support.searchParams && URLSearchParams.prototype.isPrototypeOf(body...
+                                 ^~~~~~~~~~~~~~~
+android\app\build\generated\assets\createBundleReleaseJsAndAssets\index.android.bundle:15466:26: warning: the variable "AbortController" was not declared in anonymous function " 375#"
+          var ctrl = new AbortController();
+                         ^~~~~~~~~~~~~~~
+android\app\build\generated\assets\createBundleReleaseJsAndAssets\index.android.bundle:15600:23: warning: the variable "XMLHttpRequest" was not declared in anonymous function " 379#"
+        var xhr = new XMLHttpRequest();
+                      ^~~~~~~~~~~~~~
+android\app\build\generated\assets\createBundleReleaseJsAndAssets\index.android.bundle:15145:71: warning: the variable "self" was not declared in anonymous function " 361#"
+...undefined' && globalThis || typeof self !== 'undefined' && self ||
+                                      ^~~~
+android\app\build\generated\assets\createBundleReleaseJsAndAssets\index.android.bundle:25684:27: warning: the variable "performance" was not declared in anonymous function " 682#"
+  if ("object" === typeof performance && "function" === typeof performance.no...
+                          ^~~~~~~~~~~
+android\app\build\generated\assets\createBundleReleaseJsAndAssets\index.android.bundle:25707:26: warning: the variable "navigator" was not declared in anonymous function " 682#"
+  "undefined" !== typeof navigator && undefined !== navigator.scheduling && u...
+                         ^~~~~~~~~
+android\app\build\generated\assets\createBundleReleaseJsAndAssets\index.android.bundle:25817:37: warning: the variable "MessageChannel" was not declared in anonymous function " 682#"
+  };else if ("undefined" !== typeof MessageChannel) {
+                                    ^~~~~~~~~~~~~~
+android\app\build\generated\assets\createBundleReleaseJsAndAssets\index.android.bundle:25832:34: warning: the variable "nativeRuntimeScheduler" was not declared in anonymous function " 682#"
+... = "undefined" !== typeof nativeRuntimeScheduler ? nativeRuntimeScheduler....
+                             ^~~~~~~~~~~~~~~~~~~~~~
+android\app\build\generated\assets\createBundleReleaseJsAndAssets\index.android.bundle:35113:34: warning: the variable "requestAnimationFrame" was not declared in function "start 9#"
+...    this._animationFrame = requestAnimationFrame(this.onUpdate.bind(this));
+                              ^~~~~~~~~~~~~~~~~~~~~
+android\app\build\generated\assets\createBundleReleaseJsAndAssets\index.android.bundle:79267:20: warning: the variable "cancelAnimationFrame" was not declared in function "schedule 1#"
+      var cancel = cancelAnimationFrame;
+                   ^~~~~~~~~~~~~~~~~~~~
+android\app\build\generated\assets\createBundleReleaseJsAndAssets\index.android.bundle:80268:14: warning: the variable "setInterval" was not declared in anonymous function " 2158#"
+      return setInterval.apply(undefined, __spreadArray([handler, timeout], _...
+             ^~~~~~~~~~~
+android\app\build\generated\assets\createBundleReleaseJsAndAssets\index.android.bundle:80280:101: warning: the variable "clearInterval" was not declared in anonymous function " 2161#"
+...d : delegate.clearInterval) || clearInterval)(handle);
+                                  ^~~~~~~~~~~~~
+
+> Task :app:generateReleaseResValues
+> Task :app:processReleaseGoogleServices
+> Task :app:mapReleaseSourceSetPaths
+> Task :app:generateReleaseResources
+> Task :app:packageReleaseResources
+> Task :app:createReleaseCompatibleScreenManifests
+> Task :app:extractDeepLinksRelease
+> Task :app:parseReleaseLocalResources
+> Task :app:mergeReleaseResources FAILED
+> Task :app:processReleaseMainManifest
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:mergeReleaseResources'.
+> Multiple task action failures occurred:
+   > A failure occurred while executing com.android.build.gradle.internal.res.Aapt2CompileRunnable
+      > Android resource compilation failed
+        ERROR: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\android\app\src\main\res\mipmap-mdpi\ic_launcher_round.png: AAPT: error: file failed to compile.
+            
+   > A failure occurred while executing com.android.build.gradle.internal.res.Aapt2CompileRunnable
+      > Android resource compilation failed
+        ERROR: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\android\app\src\main\res\mipmap-xxxhdpi\ic_launcher.png: AAPT: error: file failed to compile.
+            
+   > A failure occurred while executing com.android.build.gradle.internal.res.Aapt2CompileRunnable
+      > Android resource compilation failed
+        ERROR: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\android\app\src\main\res\mipmap-xhdpi\ic_launcher_round.png: AAPT: error: file failed to compile.
+            
+   > A failure occurred while executing com.android.build.gradle.internal.res.Aapt2CompileRunnable
+      > Android resource compilation failed
+        ERROR: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\android\app\src\main\res\mipmap-xhdpi\ic_launcher.png: AAPT: error: file failed to compile.
+            
+   > A failure occurred while executing com.android.build.gradle.internal.res.Aapt2CompileRunnable
+      > Android resource compilation failed
+        ERROR: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\android\app\src\main\res\mipmap-hdpi\ic_launcher_round.png: AAPT: error: file failed to compile.
+            
+   > A failure occurred while executing com.android.build.gradle.internal.res.Aapt2CompileRunnable
+      > Android resource compilation failed
+        ERROR: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\android\app\src\main\res\mipmap-hdpi\ic_launcher.png: AAPT: error: file failed to compile.
+            
+   > A failure occurred while executing com.android.build.gradle.internal.res.Aapt2CompileRunnable
+      > Android resource compilation failed
+        ERROR: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\android\app\src\main\res\mipmap-mdpi\ic_launcher.png: AAPT: error: file failed to compile.
+            
+   > A failure occurred while executing com.android.build.gradle.internal.res.Aapt2CompileRunnable
+      > Android resource compilation failed
+        ERROR: C:\Users\asifr\.gemini\antigravity\scratch\helmet-safety-app\android\app\src\main\res\mipmap-xxhdpi\ic_launcher.png: AAPT: error: file failed to compile.
+            
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.6/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 39s
+644 actionable tasks: 559 executed, 85 up-to-date

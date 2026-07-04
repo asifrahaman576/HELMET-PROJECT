@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#D32F2F"
+    android:gravity="center">
+
+    <!-- Animated Background Pulse -->
+    <View
+        android:id="@+id/pulse_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/gradient_background"
+        android:alpha="0.5" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="40dp">
+
+        <!-- Lottie Crash Animation -->
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/crash_animation"
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            app:lottie_rawRes="@raw/crash_anim"
+            app:lottie_autoPlay="true"
+            app:lottie_loop="true" />
+
+        <TextView
+            android:id="@+id/crash_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🚨 CRASH DETECTED!\n\nSlide to Cancel\n\n30s"
+            android:textSize="32sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:textAlignment="center"
+            android:layout_marginTop="24dp"
+            android:shadowColor="#000000"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="4" />
+
+        <!-- Progress Ring -->
+        <ProgressBar
+            android:id="@+id/countdown_progress"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="200dp"
+            android:layout_height="8dp"
+            android:layout_marginTop="32dp"
+            android:max="30"
+            android:progress="30"
+            android:progressTint="#FFFFFF"
+            android:progressBackgroundTint="#40FFFFFF"
+            android:indeterminate="false" />
+
+        <!-- Modern Slide to Cancel Button -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cancel_card"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            app:cardCornerRadius="45dp"
+            app:cardElevation="12dp"
+            app:cardBackgroundColor="#C62828"
+            android:layout_marginTop="40dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <!-- Slide Track -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/button_cancel"
+                    android:alpha="0.8" />
+
+                <!-- Slide Thumb -->
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cancel_button"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="5dp"
+                    app:cardCornerRadius="40dp"
+                    app:cardElevation="8dp"
+                    app:cardBackgroundColor="#FFFFFF">
+
+                    <ImageView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:layout_gravity="center"
+                        android:src="@android:drawable/ic_menu_close_clear_cancel"
+                        android:tint="#D32F2F" />
+
+                </androidx.cardview.widget.CardView>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="← Slide to Cancel Emergency"
+                    android:textSize="18sp"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"
+                    android:layout_centerInParent="true"
+                    android:layout_marginStart="80dp" />
+
+            </RelativeLayout>
+
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⚠️ Emergency services will be contacted automatically"
+            android:textSize="15sp"
+            android:textColor="#FFEBEE"
+            android:layout_marginTop="32dp"
+            android:gravity="center"
+            android:textAlignment="center"
+            android:shadowColor="#000000"
+            android:shadowDx="1"
+            android:shadowDy="1"
+            android:shadowRadius="2" />
+
+        <!-- Pulsing Emergency Icon -->
+        <ImageView
+            android:id="@+id/emergency_icon"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="24dp"
+            android:src="@drawable/ic_medical"
+            android:alpha="0.8" />
+
+    </LinearLayout>
+
+</RelativeLayout>

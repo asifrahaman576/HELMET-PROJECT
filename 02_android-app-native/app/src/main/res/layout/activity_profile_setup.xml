@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_background"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/spacing_xxlarge">
+
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/profile_animation"
+            android:layout_width="@dimen/animation_size_large"
+            android:layout_height="@dimen/animation_size_large"
+            app:lottie_rawRes="@raw/helmet_anim"
+            app:lottie_autoPlay="true"
+            app:lottie_loop="true"
+            android:layout_marginTop="@dimen/spacing_xxlarge"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Complete Profile"
+            android:textSize="@dimen/text_size_huge"
+            android:textColor="@color/text_primary"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-black"
+            android:layout_marginTop="@dimen/spacing_large"
+            app:layout_constraintTop_toBottomOf="@id/profile_animation"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView
+            android:id="@+id/subtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Set up your safety profile"
+            android:textSize="@dimen/text_size_small"
+            android:textColor="@color/text_secondary"
+            android:layout_marginTop="@dimen/spacing_tiny"
+            app:layout_constraintTop_toBottomOf="@id/title"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/name_card"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="@dimen/card_radius_large"
+            app:cardElevation="@dimen/elevation_medium"
+            app:cardBackgroundColor="@color/card_dark"
+            android:layout_marginTop="@dimen/spacing_xxlarge"
+            app:layout_constraintTop_toBottomOf="@id/subtitle"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <EditText
+                android:id="@+id/name_input"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/input_height_xlarge"
+                android:hint="Full Name"
+                android:inputType="textPersonName"
+                android:textColor="@color/text_primary"
+                android:textColorHint="@color/text_hint"
+                android:background="@android:color/transparent"
+                android:paddingStart="@dimen/spacing_xlarge"
+                android:paddingEnd="@dimen/spacing_xlarge"
+                android:textSize="@dimen/text_size_normal" />
+
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/blood_card"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="@dimen/card_radius_large"
+            app:cardElevation="@dimen/elevation_medium"
+            app:cardBackgroundColor="@color/card_dark"
+            android:layout_marginTop="@dimen/spacing_medium"
+            app:layout_constraintTop_toBottomOf="@id/name_card"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <Spinner
+                android:id="@+id/blood_group_spinner"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/input_height_xlarge"
+                android:background="@android:color/transparent"
+                android:paddingStart="@dimen/spacing_xlarge"
+                android:paddingEnd="@dimen/spacing_xlarge"
+                android:spinnerMode="dropdown" />
+
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/bike_card"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="@dimen/card_radius_large"
+            app:cardElevation="@dimen/elevation_medium"
+            app:cardBackgroundColor="@color/card_dark"
+            android:layout_marginTop="@dimen/spacing_medium"
+            app:layout_constraintTop_toBottomOf="@id/blood_card"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <EditText
+                android:id="@+id/bike_number_input"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/input_height_xlarge"
+                android:hint="Bike Number"
+                android:inputType="textCapCharacters"
+                android:textColor="@color/text_primary"
+                android:textColorHint="@color/text_hint"
+                android:background="@android:color/transparent"
+                android:paddingStart="@dimen/spacing_xlarge"
+                android:paddingEnd="@dimen/spacing_xlarge"
+                android:textSize="@dimen/text_size_normal" />
+
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/contact1_card"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="@dimen/card_radius_large"
+            app:cardElevation="@dimen/elevation_medium"
+            app:cardBackgroundColor="@color/card_dark"
+            android:layout_marginTop="@dimen/spacing_medium"
+            app:layout_constraintTop_toBottomOf="@id/bike_card"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <EditText
+                android:id="@+id/contact1_input"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/input_height_xlarge"
+                android:hint="Emergency Contact 1"
+                android:inputType="phone"
+                android:textColor="@color/text_primary"
+                android:textColorHint="@color/text_hint"
+                android:background="@android:color/transparent"
+                android:paddingStart="@dimen/spacing_xlarge"
+                android:paddingEnd="@dimen/spacing_xlarge"
+                android:textSize="@dimen/text_size_normal" />
+
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/contact2_card"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="@dimen/card_radius_large"
+            app:cardElevation="@dimen/elevation_medium"
+            app:cardBackgroundColor="@color/card_dark"
+            android:layout_marginTop="@dimen/spacing_medium"
+            app:layout_constraintTop_toBottomOf="@id/contact1_card"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <EditText
+                android:id="@+id/contact2_input"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/input_height_xlarge"
+                android:hint="Emergency Contact 2 (Optional)"
+                android:inputType="phone"
+                android:textColor="@color/text_primary"
+                android:textColorHint="@color/text_hint"
+                android:background="@android:color/transparent"
+                android:paddingStart="@dimen/spacing_xlarge"
+                android:paddingEnd="@dimen/spacing_xlarge"
+                android:textSize="@dimen/text_size_normal" />
+
+        </androidx.cardview.widget.CardView>
+
+        <Button
+            android:id="@+id/save_button"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/button_height_xlarge"
+            android:text="Save Profile"
+            android:textSize="@dimen/text_size_medium"
+            android:textColor="@color/text_primary"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-black"
+            android:background="@drawable/button_gradient_primary"
+            android:elevation="@dimen/elevation_large"
+            android:stateListAnimator="@animator/button_elevation"
+            android:layout_marginTop="@dimen/spacing_xxlarge"
+            app:layout_constraintTop_toBottomOf="@id/contact2_card"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <ProgressBar
+            android:id="@+id/progress_bar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            android:layout_marginTop="@dimen/spacing_xxlarge"
+            android:layout_marginBottom="@dimen/spacing_xxlarge"
+            android:indeterminateTint="@color/primary_electric"
+            app:layout_constraintTop_toBottomOf="@id/save_button"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
